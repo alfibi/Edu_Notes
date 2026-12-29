@@ -1,5 +1,5 @@
 # EduNotes
-
+ 
 A prototype app for college students to access study material from their institution. 
 
 ## Description 
