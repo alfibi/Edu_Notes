@@ -2,7 +2,7 @@
  
 A prototype app for college students to access study material from their institution. 
 
-## Description
+## Description 
 
 EduNotes is designed to help students easily find and access study resources provided by their college or university. The project serves as a central hub where students can browse, download, and manage educational materials relevant to their courses.
 
